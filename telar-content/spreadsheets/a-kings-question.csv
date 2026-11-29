@@ -1,0 +1,20 @@
+step,object,x,y,zoom,page,question,answer,alt_text,layer1_button,layer1_content,layer2_button,layer2_content,clip_start,clip_end,loop
+paso,objeto,x,y,zoom,pagina,pregunta,respuesta,texto_alt,boton1,contenido1,boton2,contenido2,inicio_clip,fin_clip,bucle
+1,pintura-de-teozacoalco,0.4477240493056572,0.5253096770611146,1.1221073476693733,,Does this map answer a Spanish kings request or does it show us more?,"Yes, it does answer the king's request. But the Mixtec painter added their own touch to it. Such as glyphs, two of which depict towns. If you look closely at the bottom left you can see two temples. These are glyphs that work as town names. 
+
+
+Cline (1964,366) (Whittington 2017, 267)",,What the King asked:,a-kings-question-what-did-the.md,What the King Got,a-kings-question-step1-layer2.md,,,
+2,pintura-de-teozacoalco,0.12932592663630083,0.7055853291121907,7.430083706880001,,What does this glyph represent,"It represents Chiyo Cahnu, the Mixtec name for Teozacoalco (Whittington 2017, 267). Instead of writing the name in letter, like the king requested, the painter drew it. The glyph is a temple on a stepped platofrm, with a figure leaning into its base, and it has a red pattern underneath. ",,,,,,,,
+3,pintura-de-teozacoalco,0.14332383958916972,0.6991190025651655,6.191736422399998,,Who is this couple?,,,,,,,,,
+4,pintura-de-teozacoalco,0.060760157608315546,0.9068119942515658,10.699320537907196,,Whose glyph is this?,,,,,,,,,
+5,pintura-de-teozacoalco,0.17801366825866127,0.552660954747316,2.985983999999999,,How are these royal families connected?,,,,,,,,,
+6,pintura-de-teozacoalco,0.22449484491613692,0.3310215755163994,2.985983999999999,,Where is this procession going?,,,,,,,,,
+7,pintura-de-teozacoalco,0.4284770091048545,0.36645286771440183,2.985983999999999,,Why does the family tree cross into the land?,,,,,,,,,
+8,pintura-de-teozacoalco,0.5153046387298365,0.43314413557802495,10.699320537907193,,Who lived in these houses?,,,,,,,,,
+9,pintura-de-teozacoalco,0.6744111586258053,0.1656443035029794,4.299816959999998,,What do the symbols around the circle mean?,,,,,,,,,
+10,pintura-de-teozacoalco,0.7025412336157509,0.4689014109180288,10.699320537907193,,Why does each town have two names?,,,,,,,,,
+11,pintura-de-teozacoalco,0.5637961382575304,0.44387131054144585,10.699320537907193,,Why is there a cross on this mountain?,,,,,,,,,
+12,pintura-de-teozacoalco,0.4650214178519589,0.3673149796427546,18.488425889503628,,What do these footprints tell us?,,,,,,,,,
+13,pintura-de-teozacoalco,0.7358107644622476,0.8276857677880651,12.839184645488631,,What do symbols like these tell us?,,,,,,,,,
+14,pintura-de-teozacoalco,0.37834088210484373,0.3692577768658118,10.699320537907193,,What do symbols like these tell us pt 2?,,,,,,,,,
+15,pintura-de-teozacoalco,0.5,0.5,1,,"So, who was this map really for?",,,,,,,,,
