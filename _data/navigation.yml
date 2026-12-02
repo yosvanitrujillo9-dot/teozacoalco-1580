@@ -10,4 +10,7 @@ menu:
     url: "/glossary/"
   - title_en: "About"
     titulo_es: "About"
-    url: "/about/"
+    url: "/bibliography/"
+  - title_en: "Glossay"
+    titulo_es: "Glossay"
+    url: "/kings-questionsmentioned/"
